@@ -1,0 +1,173 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#000;
+    color:white;
+    font-family:'Orbitron',sans-serif;
+    overflow-x:hidden;
+}
+
+.background{
+    position:fixed;
+    inset:0;
+    background:
+    radial-gradient(circle at top,#222 0%,#000 60%);
+    z-index:-1;
+}
+
+header{
+    text-align:center;
+    padding:60px 20px;
+}
+
+.logo{
+    width:250px;
+    max-width:80%;
+    transition:.4s;
+}
+
+.logo:hover{
+    transform:scale(1.08);
+}
+
+h1{
+    font-size:5rem;
+    margin-top:20px;
+}
+
+.tagline{
+    color:#aaa;
+    font-size:1.3rem;
+}
+
+section{
+    max-width:1200px;
+    margin:auto;
+    padding:80px 20px;
+}
+
+h2{
+    text-align:center;
+    margin-bottom:30px;
+    font-size:2.5rem;
+}
+
+.about p{
+    text-align:center;
+    color:#bbb;
+    max-width:800px;
+    margin:auto;
+    line-height:1.8;
+}
+
+.leaders{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.card{
+    width:350px;
+    background:#111;
+    border:1px solid #333;
+    border-radius:20px;
+    text-align:center;
+    padding:40px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    border-color:white;
+    box-shadow:0 0 30px rgba(255,255,255,.25);
+}
+
+.card h3{
+    margin-bottom:15px;
+}
+
+.card p{
+    font-size:1.4rem;
+    font-weight:700;
+}
+
+.features{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+}
+
+.feature{
+    width:300px;
+    background:#111;
+    padding:30px;
+    border-radius:15px;
+    text-align:center;
+    transition:.3s;
+}
+
+.feature:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 25px rgba(255,255,255,.2);
+}
+
+.feature h3{
+    margin:15px 0;
+}
+
+.feature p{
+    color:#aaa;
+}
+
+footer{
+    text-align:center;
+    padding:70px 20px;
+}
+
+.discord-btn{
+    display:inline-flex;
+    align-items:center;
+    gap:15px;
+    text-decoration:none;
+    color:white;
+    background:#111;
+    border:2px solid white;
+    padding:18px 35px;
+    border-radius:15px;
+    font-size:1.2rem;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.discord-btn:hover{
+    transform:translateY(-5px) scale(1.08);
+    background:white;
+    color:black;
+    box-shadow:0 0 40px white;
+}
+
+.copyright{
+    margin-top:25px;
+    color:#666;
+}
+
+@media(max-width:768px){
+
+    h1{
+        font-size:3rem;
+    }
+
+    .card{
+        width:100%;
+    }
+
+    .feature{
+        width:100%;
+    }
+}
